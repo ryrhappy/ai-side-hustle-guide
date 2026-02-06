@@ -3,7 +3,7 @@
 ## 贡献方式
 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。
 ## 贡献方法
- - 欢迎投稿，推荐或自荐文章/软件/资源，请[提交 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) 。
+ - 欢迎投稿，推荐或自荐文章/软件/资源，请[提交 issue](https://github.com/ryrhappy/ai-side-hustle-guide/issues/new) 。
 ## AI副业赚钱资讯合集
 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。
 ## 如何开始副业最稳妥
@@ -15,17 +15,17 @@
 ### 一条策略
 自媒体流量是当下用AI做副业的最亲民路径。
 ## 常用资源清单
-🌍 [跨境出海技术栈](https://github.com/XiaomingX/indie-hacker-tools-plus)
+🌍 [跨境出海技术栈](https://github.com/ryrhappy/indie-hacker-tools-plus)
 
-🤖 [AI搞钱原则手册](https://github.com/XiaomingX/ai-money-maker-handbook)
+🤖 [AI搞钱原则手册](https://github.com/ryrhappy/ai-side-hustle-guide)
 
-🛠️ [构建你自己的X](https://github.com/XiaomingX/build-your-own-xxx)
+🛠️ [构建你自己的X](https://github.com/ryrhappy/build-your-own-xxx)
 
-📋 [1000个中国独立开发者项目](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)
+📋 [1000个中国独立开发者项目](https://github.com/ryrhappy/1000-chinese-independent-developer-plus)
 
-📋 [100k-us-domains:ai导航站点数据集](https://github.com/XiaomingX/100k-us-domains)
+📋 [100k-us-domains:ai导航站点数据集](https://github.com/ryrhappy/100k-us-domains)
 
-🧠 [世界上覆盖最全的优秀Qwen提示语大全](https://github.com/XiaomingX/awesome-qwen-prompt-insight)
+🧠 [世界上覆盖最全的优秀Qwen提示语大全](https://github.com/ryrhappy/awesome-qwen-prompt-insight)
 
 # 写给 0-1 岁的初创公司合伙人 系列文章汇总
 1. [什么是 MAU 指标，什么是 ARR、PMF](https://blog.csdn.net/2408_89348881/article/details/154359112)

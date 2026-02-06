@@ -1,4 +1,4 @@
-# ai-money-maker
+# ai-side-hustle-guide
 
 ## How to Contribute
 We welcome everyone to share examples of making money with AI, including articles, websites, blogs, tweets, and more.
